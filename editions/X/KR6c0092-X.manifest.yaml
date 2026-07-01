@@ -1,0 +1,490 @@
+canonical_identifier: bkk:krp/KR6c0092/X/v1
+canonical_location: https://kanripo.org/bkk/KR6c0092/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛經彙纂
+  identifiers:
+    krp: KR6c0092
+    cbeta: X25n0504
+    cbeta_old_id: X25n0504
+    authorityid: CA0001688
+    json_key: X0504
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X25/X25n0504.xml
+    old_id: X25n0504
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0092_000-X.yaml, hash: 'sha256:a3a62e047e989d1c875c24fcc535555ac5c3f3880772f4ab873bca71c8c00dc6'}
+  - {seq: 1, filename: KR6c0092_001-X.yaml, hash: 'sha256:5e1fc3f22e11ef008088754879b80a7df0dfd40fd418e2e814dfe01a747f24e0'}
+  - {seq: 2, filename: KR6c0092_002-X.yaml, hash: 'sha256:31c45eb52feab58ea473513e18bca0e3ad0b5ea8764024564665fbb7b219d0b7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0092_000-X.markers.yaml, hash: 'sha256:e82b356122199bccc5765dd3a922da4cd29918fecbb641e34040cd211428bd87'}
+  - {seq: 1, role: markers, filename: assets/KR6c0092_001-X.markers.yaml, hash: 'sha256:3353142a43425dfd01a3facbe1ac5e402a270d2e134966e23b9097c29c95d70d'}
+  - {seq: 2, role: markers, filename: assets/KR6c0092_002-X.markers.yaml, hash: 'sha256:fe79c42a2b2fa545e4d8c3af8398c6f5a6dd079723c0de49e44979a62af25206'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6c0092_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 504-A 金剛經彚纂原序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6c0092_X_000-mulu-2
+    span:
+    - front
+    - 422
+    - 422
+  label: No. 504-B 重刻金剛經彚纂序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6c0092_X_000-mulu-3
+    span:
+    - front
+    - 1071
+    - 1071
+  label: 金剛經註說彚纂凡例
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6c0092_X_000-mulu-4
+    span:
+    - front
+    - 2676
+    - 2676
+  label: 引用書目
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6c0092_X_000-mulu-5
+    span:
+    - front
+    - 3045
+    - 3045
+  label: No. 504-C 總說
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6c0092_X_000-mulu-6
+    span:
+    - front
+    - 6052
+    - 6052
+  label: No. 504-D
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6c0092_X_000-mulu-7
+    span:
+    - front
+    - 6052
+    - 6052
+  label: 全經綱領
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6c0092_X_000-mulu-8
+    span:
+    - front
+    - 6223
+    - 6223
+  label: 各分經旨
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6c0092_X_000-mulu-9
+    span:
+    - front
+    - 6590
+    - 6590
+  label: No. 504-E 金剛經三十二分總提
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6c0092_X_000-mulu-10
+    span:
+    - front
+    - 7288
+    - 7288
+  label: No. 504-F 全經大綱
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 35911
+  label: 金剛經彚纂
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 經題
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-mulu-2
+    span:
+    - body
+    - 569
+    - 569
+  label: 法會因由分第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-mulu-3
+    span:
+    - body
+    - 2101
+    - 2101
+  label: 善現啟請分第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-mulu-4
+    span:
+    - body
+    - 4445
+    - 4445
+  label: 大乘正宗分第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-mulu-5
+    span:
+    - body
+    - 6515
+    - 6515
+  label: 妙行無住分第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-mulu-6
+    span:
+    - body
+    - 9410
+    - 9410
+  label: 如理實見分第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-mulu-7
+    span:
+    - body
+    - 10912
+    - 10912
+  label: 正信希有分第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-mulu-8
+    span:
+    - body
+    - 13174
+    - 13174
+  label: 無得無說分第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-mulu-9
+    span:
+    - body
+    - 14374
+    - 14374
+  label: 依法出生分第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-mulu-10
+    span:
+    - body
+    - 16080
+    - 16080
+  label: 一相無相分第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-mulu-11
+    span:
+    - body
+    - 18144
+    - 18144
+  label: 莊嚴淨土分第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-mulu-12
+    span:
+    - body
+    - 20757
+    - 20757
+  label: 無為福勝分第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-mulu-13
+    span:
+    - body
+    - 21846
+    - 21846
+  label: 尊重正教分第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-mulu-14
+    span:
+    - body
+    - 23183
+    - 23183
+  label: 如法受持分第十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-mulu-15
+    span:
+    - body
+    - 26733
+    - 26733
+  label: 離相寂滅分第十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-mulu-16
+    span:
+    - body
+    - 32199
+    - 32199
+  label: 持經功德分第十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0092_X_001-mulu-17
+    span:
+    - body
+    - 34168
+    - 34168
+  label: 能淨業障分第十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 27154
+  label: 金剛般若波羅蜜經卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-mulu-1
+    span:
+    - body
+    - 477
+    - 477
+  label: 究竟無我分第十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-mulu-2
+    span:
+    - body
+    - 6280
+    - 6280
+  label: 一體同觀分第十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-mulu-3
+    span:
+    - body
+    - 8159
+    - 8159
+  label: 法界通化分第十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-mulu-4
+    span:
+    - body
+    - 9204
+    - 9204
+  label: 離色離相分第二十
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-mulu-5
+    span:
+    - body
+    - 10096
+    - 10096
+  label: 非說所說分第二十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-mulu-6
+    span:
+    - body
+    - 11318
+    - 11318
+  label: 無法可得分第二十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-mulu-7
+    span:
+    - body
+    - 12228
+    - 12228
+  label: 淨心行善分第二十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-mulu-8
+    span:
+    - body
+    - 13418
+    - 13418
+  label: 福智無比分第二十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-mulu-9
+    span:
+    - body
+    - 14213
+    - 14213
+  label: 化無所化分第二十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-mulu-10
+    span:
+    - body
+    - 15237
+    - 15237
+  label: 法身非相分第二十六
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-mulu-11
+    span:
+    - body
+    - 16841
+    - 16841
+  label: 無斷無滅分第二十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-mulu-12
+    span:
+    - body
+    - 17841
+    - 17841
+  label: 不受不貪分第二十八
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-mulu-13
+    span:
+    - body
+    - 18814
+    - 18814
+  label: 威儀寂靜分第二十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-mulu-14
+    span:
+    - body
+    - 19656
+    - 19656
+  label: 一合理相分第三十
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-mulu-15
+    span:
+    - body
+    - 23112
+    - 23112
+  label: 知見不生分第三十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-mulu-16
+    span:
+    - body
+    - 24904
+    - 24904
+  label: 應化非真分第三十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0092_X_002-mulu-17
+    span:
+    - body
+    - 26687
+    - 26687
+  label: No. 504-G 䟦
+  type: mulu
+  level: 1
+hash: sha256:a7866d371d15fbf22660a3c022dd88b269949dd316157d7d574fb28294b4f752
