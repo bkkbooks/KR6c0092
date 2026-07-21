@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6c0092_000.yaml, hash: 'sha256:33f6e28ced0b5e611857b22ab3cd1eb98eb52abaeb359ba18052c37f917292ef'}
+  - {seq: 0, filename: KR6c0092_000.yaml, hash: 'sha256:4c43e3575819c96ac7a14236386656fbc34ae27da0ad41be282658c3af6330c6'}
   - {seq: 1, filename: KR6c0092_001.yaml, hash: 'sha256:ab0e373ffc8fa2e091c5efde9e6b424192c71f990fb630e8b5b7f0dae8d6d276'}
   - {seq: 2, filename: KR6c0092_002.yaml, hash: 'sha256:05551211527eb6f2b4079e856febfcbb16f0f3790bf378a598e55ee62b4647b6'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6c0092_000.markers.yaml, hash: 'sha256:95746fa6ac14609c3cc5303d0d7570c5ed31874e73cb42ed714e16c84269decc'}
+  - {seq: 0, role: markers, filename: assets/KR6c0092_000.markers.yaml, hash: 'sha256:7142a32ec32b8d4cd375746875c09bebfe53cd9e673e13698fcffe3b6b229300'}
   - {seq: 1, role: markers, filename: assets/KR6c0092_001.markers.yaml, hash: 'sha256:16cbac99cdcfe58e10ab0743954bec89c92f4e3801a78df5d9cecf80761a9b7a'}
   - {seq: 2, role: markers, filename: assets/KR6c0092_002.markers.yaml, hash: 'sha256:ccd6ca60d2f955793c921b262d6d91b332afcebc2a54fe58fa521d59a0e85c15'}
 table_of_contents:
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0092_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 504-A 金剛經彚纂原序
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0092_X_000-mulu-2
     span:
-    - front
+    - body
     - 422
     - 422
   label: No. 504-B 重刻金剛經彚纂序
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0092_X_000-mulu-3
     span:
-    - front
+    - body
     - 1071
     - 1071
   label: 金剛經註說彚纂凡例
@@ -63,7 +63,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0092_X_000-mulu-4
     span:
-    - front
+    - body
     - 2676
     - 2676
   label: 引用書目
@@ -73,7 +73,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0092_X_000-mulu-5
     span:
-    - front
+    - body
     - 3045
     - 3045
   label: No. 504-C 總說
@@ -83,7 +83,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0092_X_000-mulu-6
     span:
-    - front
+    - body
     - 6052
     - 6052
   label: No. 504-D
@@ -93,7 +93,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0092_X_000-mulu-7
     span:
-    - front
+    - body
     - 6052
     - 6052
   label: 全經綱領
@@ -103,7 +103,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0092_X_000-mulu-8
     span:
-    - front
+    - body
     - 6223
     - 6223
   label: 各分經旨
@@ -113,7 +113,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0092_X_000-mulu-9
     span:
-    - front
+    - body
     - 6590
     - 6590
   label: No. 504-E 金剛經三十二分總提
@@ -123,7 +123,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0092_X_000-mulu-10
     span:
-    - front
+    - body
     - 7288
     - 7288
   label: No. 504-F 全經大綱
@@ -489,7 +489,7 @@ table_of_contents:
   label: No. 504-G 䟦
   type: mulu
   level: 1
-hash: sha256:cca78823598f6515778456dd16a82571574ab50169ff06352105c09ff5dd9d46
+hash: sha256:804b1489f97b9499c5467d90bebf63cdc3e9b99127bdc75cd3e0af7902e10583
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
